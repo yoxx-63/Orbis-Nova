@@ -111,7 +111,7 @@ All interfaces are intended to operate directly within the native PS4 environmen
 - [x] Custom GPU shader execution
 - [x] Custom rendering layers
 - [x] Procedural background rendering
-- [x] Animated star rendering
+- [x] Custom real-time animated PS4 backgrounds
 - [x] Custom game carousel
 - [x] Rounded game covers
 - [x] Custom navigation animations
