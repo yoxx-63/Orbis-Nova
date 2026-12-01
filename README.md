@@ -108,16 +108,6 @@ Rendered in real time, directly on the PS4 GPU, behind the native interface:
 - Output at 1080p, targeting ~60 fps.
 - Replacement of the original PS4 animated background, with the native layer cleanly restored.
 
-### NovaGraphics — GPU procedural rendering
-
-A real-time GPU particle field rendered behind the native interface, demonstrating custom shader execution and procedural animation directly on PS4 hardware.
-
-<p align="center">
-  <img src="media/gpu-particles.gif" width="85%">
-</p>
-
-<p align="center"><a href="media/gpu-particles.mp4">▶ Watch the full clip</a></p>
-
 ### PS5 Ambient Background — in development
 
 A faithful recreation of the PlayStation 5 ambient home background, built on the NovaGraphics engine:
